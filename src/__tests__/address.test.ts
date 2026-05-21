@@ -1,7 +1,7 @@
 import { BitgesellBlockchainSDK } from "../api"
 // import { sdkConfig } from "./sdkConfig"
 
-describe.only('Address Wrapper class tests', () => {
+describe('Address Wrapper class tests', () => {
   const sdkConfig = {
     baseAPIURL: 'https://api.bitaps.com/bgl/v1/blockchain',
     logger: console.log

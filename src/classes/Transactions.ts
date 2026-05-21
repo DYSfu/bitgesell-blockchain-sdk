@@ -6,7 +6,7 @@ export class Transaction {
   private logger: (arg: string) => void
   constructor(config: SDKConfig) {
     this.apiV1URL = config.baseAPIURL || 'https://api.bitaps.com/bgl/v1/blockchain'
-    this.logger = this.logger || ((arg) => arg)
+    this.logger = config.logger || ((arg) => arg)
   }
 
   /**
